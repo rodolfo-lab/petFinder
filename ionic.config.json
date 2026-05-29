@@ -1,0 +1,7 @@
+{
+  "name": "petFinder",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
