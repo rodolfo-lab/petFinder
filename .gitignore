@@ -68,3 +68,25 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Gradle
+.gradle/
+android/.gradle/
+android/gradle/caches/
+android/gradle/wrapper/dists/
+
+# Android build
+android/app/build/
+android/build/
+
+# Ionic/Angular
+node_modules/
+www/
+dist/
+
+# Capacitor
+android/capacitor-cordova-android-plugins/
+
+# IDE
+.vscode/
+.idea/

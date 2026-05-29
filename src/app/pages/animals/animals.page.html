@@ -1,0 +1,23 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>animals</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-list class="ListAnimals">
+    @for (animal of animals; track $index) {
+        <ion-item [routerLink]="['/animals', animal.id]" button>
+
+          <ion-avatar slot="start">
+            <ion-img [src]="animal.image"></ion-img>
+          </ion-avatar>
+
+          <ion-label>{{animal.title}}</ion-label>
+        </ion-item>
+    }
+  </ion-list>
+
+  <ion-label class="butonFound" [routerLink]="['/animals', 'report']" button>Encontrei um animal</ion-label>
+
+</ion-content>

@@ -1,0 +1,34 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>{{loadedAnimal?.title}}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ng-container *ngIf="loadedAnimal">
+    <ion-grid>
+      <ion-row>
+        <ion-col>
+          <ion-img [src]="loadedAnimal.image"></ion-img>
+        </ion-col>
+      </ion-row>
+
+      <ion-row>
+        <ion-col>
+          <ion-list>
+            <ion-item>
+              {{loadedAnimal.description}}
+            </ion-item>
+
+            <app-location></app-location>
+          </ion-list>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ng-container>
+
+  <ion-button class="save-button" (click)="found()">
+    Encontrado
+  </ion-button>
+
+</ion-content>

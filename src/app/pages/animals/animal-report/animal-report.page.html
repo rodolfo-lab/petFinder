@@ -1,0 +1,35 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>animal-report</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" overflow-y: true>
+
+  <ion-list>
+    <ion-item>
+      <ion-label position="floating">Titulo</ion-label>
+      <ion-input [(ngModel)]="animalInform.title" placeholder="Digite o titulo do post"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">descrição</ion-label>
+      <ion-input [(ngModel)]="animalInform.description" placeholder="Descrição breve sobre" row="5"></ion-input>
+    </ion-item>
+  </ion-list>
+
+  <app-camera></app-camera>
+  <app-location></app-location>
+
+  <ion-card *ngIf="validationErrors.length > 0" color="danger">
+    <ion-card-content>
+      <ul>
+        <li *ngFor="let error of validationErrors">{{ error }}</li>
+      </ul>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button class="save-button" (click)="save()">
+    Salvar
+  </ion-button>
+</ion-content>

@@ -1,3 +1,6 @@
 export const environment = {
-  production: true
+  production: true,
+  databaseName: 'animalfinderdb',
+  databaseVersion: 1,
+  tableNameAnimal: 'animalcardInfo'
 };
